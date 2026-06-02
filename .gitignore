@@ -1,0 +1,12 @@
+node_modules/
+.epic-executor/
+.tino-cache/
+.DS_Store
+*.log
+test-results/
+playwright-report/
+dashboard-data.json
+.playwright-mcp/
+# screenshots de dev
+*.png
+!tino-vault-sample/**/*.png
